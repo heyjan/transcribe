@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: transcribe
+  namespace: transcribe
+spec:
+  template:
+    spec:
+      containers:
+        - name: transcribe
+          env:
+            - name: TRANSCRIBE_SOURCE_DIR
+              value: /videos
+          volumeMounts:
+            - name: local-source
+              mountPath: /videos
+              readOnly: true
+      volumes:
+        - name: local-source
+          persistentVolumeClaim:
+            claimName: local-video-source
+            readOnly: true
