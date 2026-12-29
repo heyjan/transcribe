@@ -11,7 +11,7 @@ click==8.4.2
 cuda-bindings==13.3.1
 cuda-pathfinder==1.6.0
 cuda-toolkit==13.0.3.0
-filelock==3.32.2
+filelock==3.32.7
 fsspec==2026.7.0
 h11==0.16.0
 hf-xet==1.6.0
