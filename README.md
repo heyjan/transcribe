@@ -1,5 +1,11 @@
 # Video → bilingual transcript pipeline
 
+## Hosted CPU service
+
+The separate `transcription_service` API stores durable English and German Markdown and sends audio to hosted OpenRouter models. It does not use a local GPU. See [Deploy the hosted transcription service](docs/deployment.md) for the container, private Kubernetes service, credentials, PVCs, and Leshrug integration. The [runtime reference](docs/service-reference.md) records image pins, resource limits, and the retained `ai-starter/` standards clone.
+
+The instructions below describe the original GPU CLI, not the hosted service.
+
 Turns **local video files** and **YouTube videos** into sentence-level
 transcripts in **English and German**: JSON, plus an HTML page (click-to-seek
 audio player), an SRT and a plain-text file per language.

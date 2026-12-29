@@ -1,0 +1,14 @@
+*
+!Dockerfile
+!pyproject.toml
+!uv.lock
+!transcription_service/
+!transcription_service/**
+!pipeline/
+!pipeline/**
+**/__pycache__/
+**/*.pyc
+**/.env
+**/.env.*
+**/.git
+**/.git/**
