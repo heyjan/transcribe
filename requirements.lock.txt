@@ -4,7 +4,7 @@ accelerate==1.16.0
 annotated-doc==0.0.7
 anyio==4.17.0
 brotli==1.2.1
-certifi==2026.10.23
+certifi==2026.11.20
 cffi==2.1.1
 charset-normalizer==3.4.9
 click==8.4.2
